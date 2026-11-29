@@ -1,14 +1,14 @@
 {
  "username": "rennn0223",
- "fetched": "2026-11-28",
- "total": 926,
+ "fetched": "2026-11-29",
+ "total": 927,
  "best_day": {
   "date": "2026-04-24",
   "level": 4,
   "count": 64
  },
- "current_streak": 141,
- "longest_streak": 141,
+ "current_streak": 142,
+ "longest_streak": 142,
  "monthly": {
   "2025-11": 0,
   "2025-12": 24,
@@ -22,44 +22,9 @@
   "2026-08": 76,
   "2026-09": 65,
   "2026-10": 39,
-  "2026-11": 31
+  "2026-11": 32
  },
  "days": [
-  {
-   "date": "2025-11-23",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-24",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-25",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-26",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-27",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-28",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-29",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-11-30",
    "level": 0,
@@ -1877,6 +1842,11 @@
   },
   {
    "date": "2026-11-28",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-11-29",
    "level": 0,
    "count": 0
   }
