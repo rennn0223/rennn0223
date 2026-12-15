@@ -1,13 +1,13 @@
 {
  "username": "rennn0223",
- "fetched": "2026-12-13",
- "total": 979,
+ "fetched": "2026-12-15",
+ "total": 980,
  "best_day": {
   "date": "2026-04-24",
   "level": 4,
   "count": 64
  },
- "current_streak": 5,
+ "current_streak": 0,
  "longest_streak": 144,
  "monthly": {
   "2025-12": 24,
@@ -22,7 +22,7 @@
   "2026-09": 65,
   "2026-10": 39,
   "2026-11": 34,
-  "2026-12": 50
+  "2026-12": 51
  },
  "days": [
   {
@@ -1847,6 +1847,16 @@
   },
   {
    "date": "2026-12-13",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-14",
+   "level": 0,
+   "count": 0
+  },
+  {
+   "date": "2026-12-15",
    "level": 0,
    "count": 0
   }
